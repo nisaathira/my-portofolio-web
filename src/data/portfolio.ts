@@ -2,9 +2,9 @@ export const portfolio = {
   name: 'Nisa Athira',
   initials: 'NA',
   title: 'Data Analyst | Data Presenter | Statistics Graduate',
-  email: 'nisaathira28@gmail.com',
+  email: 'nisaathira12@gmail.com',
   linkedin: 'https://www.linkedin.com/in/nisa-athira/',
-  github: '#',
+  github: 'https://github.com/nisaathira',
   cv: '#',
 }
 
